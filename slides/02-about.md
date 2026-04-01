@@ -7,7 +7,6 @@
 - Vienna, Austria
 - Head of Engineering, krone.at
 - External Chromium contributor
-- I have SISO/reclient access
 
 </div>
 
