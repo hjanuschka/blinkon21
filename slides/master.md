@@ -1,0 +1,23 @@
+# Closing the loop in Chromium dev
+
+- 01-title.md
+- 02-about.md
+- 03-tobi.md
+- 04-schmidt.md
+- 04b-clevel-fomo.md
+- 05-tools-are-here.md
+- 06-llms-without-tools.md
+- 09-on-the-loop-chromium.md
+- 10-the-360.md
+- 11-context-sources.md
+- 12-what-changes.md
+- 13-real-example.md
+- 13b-my-reality.md
+- 13c-triage.md
+- 13d-triage-work.md
+- 13e-triage-more.md
+- 13g-chromium-helper.md
+- 13bb-pi-review.md
+- 13f-predictions.md
+- 14-wip-gaps.md
+- 16-thank-you.md
