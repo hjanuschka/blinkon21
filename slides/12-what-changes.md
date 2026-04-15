@@ -18,9 +18,8 @@
 
 - Agent pulls context from each source itself
 - Patches match local style and conventions
-- Bot failures are triaged, not feared
-- Human validates with eyes and browser
-- You stay on the loop, not buried in every step
+- Bot failures are understood instead of only red lights
+- Human validates with eyes and browser/phone/...
 
 </div>
 

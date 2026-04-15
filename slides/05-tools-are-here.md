@@ -25,9 +25,12 @@
 <div class="box" style="margin-top:12px;">
 <p class="accent">Pi: yet another AI thing from Austria</p>
 
-- EU not great at models, but Austria? Grumpy old folks tinkering with them
+- Austria 🇦🇹 has a nice little community of harness tinkerers
 - Coding agent harness: skills, extensions, custom tools
-- Backbone of this talk: every loop runs through it
+- It's your agent
+- Minimalism is key
+- Context is precious
+- read, write, edit, shell: no more tools needed
 - <a href="https://shittycodingagent.ai">shittycodingagent.ai</a>
 
 </div>

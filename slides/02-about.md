@@ -12,8 +12,9 @@
 
 <div class="box">
 
-- I do open source since I am a little kid: it is my mental health balance to my day job
-- Addicted to Chromium: infinite can of worms. The more I know, the more I know I know nothing
+- **I ❤️ OSS**: it fuels my batteries for the day job
+- **Addicted to Chromium**: I enjoy being the dumbest in the room because that is where I learn the most
+- [first CL 4964180, not landed, but got me hooked](http://crrev.com/c/4964180)
 
 </div>
 

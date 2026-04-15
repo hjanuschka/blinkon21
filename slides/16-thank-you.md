@@ -12,5 +12,5 @@
 
 <div class="box quote-card" style="margin-top:10px;">
 <p class="small muted">Where do I see myself in 5 years?</p>
-<p class="accent">Tingling through big corps offering unslop know-how, cleaning up C-level vibed apps.</p>
+<p class="accent">Teaming up with big corps, offering unslop know-how, cleaning up C-level vibed apps.</p>
 </div>

@@ -16,4 +16,3 @@
   <div class="flow-step"><span class="dot-inline" style="background:#ffc107"></span> <strong class="white">Landed</strong> <span class="muted">CL 7643688 merged</span></div>
 </div>
 
-<p class="muted">This is not a demo. This is how it works day to day.</p>
